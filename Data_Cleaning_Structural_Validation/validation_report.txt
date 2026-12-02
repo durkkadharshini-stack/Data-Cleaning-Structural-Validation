@@ -1,0 +1,14 @@
+Original rows: 11
+Rows removed because Customer_ID was missing: 0
+Duplicate customer rows removed: 1
+Invalid ages changed to missing before filling: 1
+Missing/invalid ages filled using median: 2
+Invalid dates marked as Unknown: 1
+Invalid phone numbers marked as Not Provided: 1
+Final rows: 10
+
+STRUCTURAL VALIDATION
+Required columns present: True
+Duplicate Customer_ID values remaining: 0
+Missing Customer_ID values remaining: 0
+All ages between 0 and 100: True

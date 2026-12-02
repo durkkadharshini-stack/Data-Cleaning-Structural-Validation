@@ -1,0 +1,11 @@
+Customer_ID,Name,Email,Age,Join_Date,City,Phone
+C001,Anita Kumar,anita@gmail.com,21,2026-05-01,Chennai,9876543210
+C002,Ravi,ravi@gmail.com,22,2026-02-05,Coimbatore,9876543211
+C003,Meena,Not Provided,24,2026-02-10,Madurai,9876543212
+C004,Karthik,karthik@gmail.com,22,2026-12-03,Salem,9876543213
+C005,Unknown,priya@gmail.com,23,2026-03-15,Trichy,9876543214
+C006,Suresh,suresh@gmail.com,22,Unknown,Erode,Not Provided
+C007,Divya,divya@gmail.com,20,2026-01-04,Unknown,9876543216
+C008,Arun,arun@gmail.com,25,2026-05-01,Vellore,Not Provided
+C009,Nila,nila@gmail.com,19,2026-05-18,Chennai,9876543218
+C010,Hari,hari@gmail.com,22,2026-06-18,Tiruppur,9876543219
